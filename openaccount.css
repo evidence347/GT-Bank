@@ -1,0 +1,91 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+body{
+    display: block;
+    margin: 8px;
+}
+.navbar{
+    
+    margin-left: -450px;
+    height: 100px;
+    background-color: white;
+    margin-top: -70px;
+}
+
+
+nav ul{
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    margin-left: 500px;
+    margin-top: -10px;
+    text-decoration: none;
+   
+}
+
+nav a{
+    text-decoration: none;
+    color: rgb(19, 18, 18);
+    font-size: 20px;
+    color: orangered;
+} 
+label{
+    margin-left: 600px;
+    font-size: 17px; 
+}
+
+#file{
+    height: 20px;
+    width: 400px;
+    margin-left: 59px;
+}
+#mal{
+    height: 20px;
+    width: 400px;
+    margin-left: 30px;
+}
+#pol{
+    height: 20px;
+    width: 400px;
+    margin-left: 26px;
+}
+#acc{
+    height: 20px;
+    width: 400px;
+    margin-left: 42px;
+}
+#sel{
+    height: 20px;
+    width: 400px;
+    margin-left: 39px;
+}
+#num{
+    height: 20px;
+    width: 400px;
+    margin-left: 103px;
+}
+#pas{
+    height: 20px;
+    width: 400px;
+    margin-left: 70px;
+}
+#con{
+     height: 20px;
+    width: 400px;
+    margin-left: 5px;
+}
+button{
+    font-size: 17px;
+    color: white;
+    background-color: orangered;
+    border-color: orangered;
+    margin-left: 800px;
+    height: 35px;
+    width: 300px;
+    font-weight: bolder;
+    cursor: pointer;
+    
+}
+
