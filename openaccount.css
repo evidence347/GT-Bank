@@ -31,8 +31,15 @@ nav a{
     font-size: 20px;
     color: orangered;
 } 
+nav a:hover{
+    text-decoration: underline;
+    text-decoration-color: orangered;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 20px;
+
+}
 label{
-    margin-left: 600px;
+    margin-left: 340px;
     font-size: 17px; 
 }
 
@@ -81,7 +88,7 @@ button{
     color: white;
     background-color: orangered;
     border-color: orangered;
-    margin-left: 800px;
+    margin-left: 500px;
     height: 35px;
     width: 300px;
     font-weight: bolder;
